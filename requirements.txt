@@ -1,0 +1,7 @@
+fastapi[standard]
+pyjwt
+pwdlib[argon2]
+uvicorn
+sqlmodel
+pydantic-settings
+python-dotenv
